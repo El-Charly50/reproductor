@@ -1,0 +1,209 @@
+QWidget {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #263238, stop:1 #37474f);
+    color: #eceff1;
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+}
+
+QLabel, QGroupBox {
+    color: #eceff1;
+    font-size: 15px;
+    background: transparent;
+}
+
+QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #0288d1, stop:1 #0277bd);
+    color: #eceff1;
+    border: 1px solid #0288d1;
+    border-radius: 15px;
+    padding: 8px 18px;
+}
+
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #039be5, stop:1 #0288d1);
+}
+
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #0277bd, stop:1 #026aa7);
+}
+
+QPushButton:disabled {
+    background: #546e7a;
+    color: #b0bec5;
+    border: 1px solid #455a64;
+}
+
+QPushButton[objectName="playback_prev_btn"],
+QPushButton[objectName="playback_rew_btn"],
+QPushButton[objectName="playback_play_btn"],
+QPushButton[objectName="playback_fwd_btn"],
+QPushButton[objectName="playback_next_btn"],
+QPushButton[objectName="playback_pip_btn"],
+QPushButton[objectName="playback_cast_btn"],
+QPushButton[objectName="playback_fullscreen_btn"],
+QPushButton[objectName="playback_stop_btn"] {
+    background: transparent;
+    border: none;
+    padding: 5px;
+}
+
+QPushButton[objectName="playback_prev_btn"]:hover,
+QPushButton[objectName="playback_rew_btn"]:hover,
+QPushButton[objectName="playback_play_btn"]:hover,
+QPushButton[objectName="playback_fwd_btn"]:hover,
+QPushButton[objectName="playback_next_btn"]:hover,
+QPushButton[objectName="playback_pip_btn"]:hover,
+QPushButton[objectName="playback_cast_btn"]:hover,
+QPushButton[objectName="playback_fullscreen_btn"]:hover,
+QPushButton[objectName="playback_stop_btn"]:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+}
+
+QLineEdit {
+    background: #37474f;
+    color: #eceff1;
+    border: 1px solid #546e7a;
+    border-radius: 10px;
+    padding: 6px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #0288d1;
+}
+
+QListWidget, QTreeWidget {
+    background: #37474f;
+    color: #eceff1;
+    border: 1px solid #455a64;
+    border-radius: 10px;
+}
+
+QListWidget::item:selected, QTreeWidget::item:selected {
+    background: #0288d1;
+    color: #eceff1;
+}
+
+QListWidget::item:hover, QTreeWidget::item:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+QScrollArea {
+    background: transparent;
+    border: none;
+}
+
+QScrollBar:vertical {
+    background: #37474f;
+    width: 12px;
+    margin: 0px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:vertical {
+    background: #0288d1;
+    border-radius: 6px;
+    min-height: 20px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    background: none;
+    height: 0px;
+}
+
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+QTabWidget::pane {
+    border: 1px solid #455a64;
+    background: #263238;
+    border-radius: 10px;
+}
+
+QTabBar::tab {
+    background: #37474f;
+    color: #eceff1;
+    padding: 10px 20px;
+    margin: 2px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+QTabBar::tab:selected {
+    background: #0288d1;
+    color: #eceff1;
+}
+
+QTabBar::tab:hover {
+    background: #039be5;
+}
+
+QSlider::groove:horizontal {
+    height: 8px;
+    background: #546e7a;
+    border-radius: 4px;
+}
+
+QSlider::handle:horizontal {
+    background: #0288d1;
+    width: 16px;
+    height: 16px;
+    margin: -4px 0;
+    border-radius: 8px;
+}
+
+QSlider::sub-page:horizontal {
+    background: #0288d1;
+    border-radius: 4px;
+}
+
+QProgressBar {
+    background: #37474f;
+    border: 1px solid #455a64;
+    border-radius: 10px;
+    text-align: center;
+    color: #eceff1;
+}
+
+QProgressBar::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #0288d1, stop:1 #0277bd);
+    border-radius: 10px;
+}
+
+QCheckBox {
+    color: #eceff1;
+    background: transparent;
+}
+
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+    border: 1px solid #546e7a;
+    border-radius: 4px;
+    background: #37474f;
+}
+
+QCheckBox::indicator:checked {
+    background: #0288d1;
+    border: 1px solid #0288d1;
+    /* image: url(icons/check.svg); */
+}
+
+QCheckBox::indicator:hover {
+    border: 1px solid #039be5;
+}
+
+QDialog {
+    background: #263238;
+    border: 1px solid #455a64;
+    border-radius: 10px;
+}
+
+QTextEdit {
+    background: #37474f;
+    color: #eceff1;
+    border: 1px solid #455a64;
+    border-radius: 10px;
+    padding: 6px;
+}

@@ -1,0 +1,11 @@
+# Dependencias para Reproductor IPTV
+requests
+PyQt6
+python-vlc
+pychromecast
+zeroconf
+
+# IMPORTANTE: Además de instalar las dependencias de Python, debes:
+# 1. Instalar VLC Media Player desde https://www.videolan.org/vlc/
+# 2. Asegurarte que la carpeta de instalación de VLC (que contiene libvlc.dll) esté en el PATH del sistema
+# 3. O copiar libvlc.dll al directorio de trabajo del proyecto

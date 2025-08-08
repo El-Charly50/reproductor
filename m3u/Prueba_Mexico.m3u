@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MEXICO",LAS ESTRELLA.
+http://jumangis.cloud:2082/live/iUgFxkulCnJ6/ef2RFQpXheDH/117629.m3u
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MEXICO",AZTECA UNO HD
+http://jumangis.cloud:2082/live/iUgFxkulCnJ6/ef2RFQpXheDH/117609.m3u
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MEXICO",AZTECA UNO LQ
+http://jumangis.cloud:2082/live/iUgFxkulCnJ6/ef2RFQpXheDH/117610.m3u
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MEXICO",AZTECA UNO
+http://jumangis.cloud:2082/live/iUgFxkulCnJ6/ef2RFQpXheDH/117607.m3u
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MEXICO",LAS ESTRELLAS
+http://jumangis.cloud:2082/live/iUgFxkulCnJ6/ef2RFQpXheDH/117630.m3u
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MEXICO",LAS ESTRELLAS HD
+http://jumangis.cloud:2082/live/iUgFxkulCnJ6/ef2RFQpXheDH/117631.m3u
